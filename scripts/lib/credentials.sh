@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Exchanges APERTURE_OIDC_TOKEN for a Gruntwork read token and echoes the token.
+# Exchanges GRUNTWORK_OIDC_TOKEN for a Gruntwork read token and echoes the token.
 # Exchange output is written to the log file given as $1.
 # Usage: token=$(mint_gruntwork_read_token "$log_file")
 mint_gruntwork_read_token() {

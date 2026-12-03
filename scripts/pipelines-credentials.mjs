@@ -4,7 +4,7 @@ import fs from "fs"
 const main = async () => {
     try {
         const apiBaseURL = process.env.API_BASE_URL
-        const idToken = process.env.APERTURE_OIDC_TOKEN;
+        const idToken = process.env.GRUNTWORK_OIDC_TOKEN;
 
         const isRetryableError = (response) => {
             return response.status >= 500 || response.status === 429
