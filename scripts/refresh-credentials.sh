@@ -11,7 +11,7 @@
 #   /tmp/pipelines-gitlab-init/scripts/refresh-credentials.sh
 #   set -a && source build.env && set +a
 #
-# The job must declare an APERTURE_OIDC_TOKEN id token and set API_BASE_URL, unless the token
+# The job must declare a GRUNTWORK_OIDC_TOKEN id token and set API_BASE_URL, unless the token
 # was supplied as a CI variable, in which case there is nothing to refresh.
 
 set -euo pipefail
@@ -25,7 +25,7 @@ if [[ "${PIPELINES_GRUNTWORK_READ_TOKEN_SOURCE:-}" == "ci_variable" ]]; then
     exit 0
 fi
 
-: "${APERTURE_OIDC_TOKEN:?"APERTURE_OIDC_TOKEN must be set"}"
+: "${GRUNTWORK_OIDC_TOKEN:?"GRUNTWORK_OIDC_TOKEN must be set"}"
 : "${API_BASE_URL:?"API_BASE_URL must be set"}"
 
 printf "Refreshing the Gruntwork read token... "

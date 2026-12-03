@@ -21,6 +21,6 @@ script:
   - rm -rf /tmp/pipelines-actions && gw-git-clone --depth 1 -b "$GRUNTWORK_PIPELINES_ACTIONS_REF" "https://oauth2:$PIPELINES_GRUNTWORK_READ_TOKEN@github.com/gruntwork-io/pipelines-gitlab-actions.git" /tmp/pipelines-actions
 ```
 
-The job must declare an `APERTURE_OIDC_TOKEN` id token and set `API_BASE_URL`; the refresh fails
+The job must declare a `GRUNTWORK_OIDC_TOKEN` id token and set `API_BASE_URL`; the refresh fails
 if either is missing. A `PIPELINES_GRUNTWORK_READ_TOKEN` supplied as a CI variable is used as-is
 and never refreshed.

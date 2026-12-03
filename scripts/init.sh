@@ -17,7 +17,7 @@ SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" &>/dev/null && pwd)
 # shellcheck source=scripts/lib/credentials.sh
 source "$SCRIPT_DIR/lib/credentials.sh"
 
-: "${APERTURE_OIDC_TOKEN:?"APERTURE_OIDC_TOKEN must be set"}"
+: "${GRUNTWORK_OIDC_TOKEN:?"GRUNTWORK_OIDC_TOKEN must be set"}"
 : "${API_BASE_URL:?"API_BASE_URL must be set"}"
 : "${CI_COMMIT_SHA:?"Need to set CI_COMMIT_SHA"}"
 : "${CI_JOB_ID:?"Need to set CI_JOB_ID"}"
